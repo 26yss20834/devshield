@@ -1,0 +1,45 @@
+DevShield APK 검증 리포트
+=========================
+생성 일시 (UTC): 2026-12-30
+파일명: DevShield-Latest.apk (단일 루트 APK)
+실제 용량: 22,988,684 bytes (21.92 MiB)
+SHA-256: 63349a62115063251775f5cf7b1f1e113c21cacf71ac4f78c4bc78550b457431
+압축 무결성 검사: 정상 (오류 0건)
+서명 검증 (apksigner): 통과 (APK Signature Scheme v2)
+
+왜 40MB에서 21.8MB로 줄었나요?
+- 미사용 라이브러리(Retrofit/Moshi) 및 미사용 코드·리소스를 R8로 정리 (DEX 22.1MB -> ~6.0MB)
+- 이전 증분 빌드 ZIP 파일 내부의 빈 공간(단편화 패딩 ~17.3MB) 제거
+- 기능/라이브러리 누락 없음
+
+내장 Tor 엔진 (4개 CPU 아키텍처 전체 포함)
+- lib/arm64-v8a/libtor.so (포함)
+- lib/armeabi-v7a/libtor.so (포함)
+- lib/x86/libtor.so (포함)
+- lib/x86_64/libtor.so (포함)
+- AndroidManifest.xml TorService 등록 확인
+
+핵심 기능 마커 검증 (실행 코드 포함 여부)
+- AppFeatureCheckDialog (앱 정보 · 기능 점검): 포함
+- GeminiKeyStore (Android Keystore AES-256-GCM 암호화): 포함
+- GeminiDirectClient (최대 7키 자동 전환 · 모델 선택 · 실시간 모델 조회 REST): 포함
+- GeminiApiKeysDialog (7키 입력 · 모델 선택 · 연결 테스트 UI): 포함
+- QuizAiSolver (AI 화면 제어 · 수학/퀴즈 단계별 계산 · 좌표 터치 · 연속 자동 실행): 포함
+- WebAiAssistant (AI 웹사이트 요약): 포함
+- GameDevModeOverlay (로컬/소유 웹게임 개발자 모드): 포함
+- BuiltInTorEngine (내장 Tor 엔진): 포함
+- DevShieldBridge (WebView JS 브리지): 포함
+- AppCheckInit (Firebase App Check 진단/폴백): 포함
+- AI 화면 제어 강화: 같은 숫자/카드 버튼 중복 누락 수정, 입력 후 엔터(fill_enter), 캔버스/SVG 좌표 터치(click_xy), 사용자 지시사항 입력란, 최대 25단계 연속 자동 플레이 및 중지 버튼
+
+APK 받는 방법
+1. AI Studio 웹 파일 탐색기에서 바이너리(.apk) 파일이 숨겨질 수 있습니다.
+2. 가장 확실한 방법: AI Studio 설정 메뉴의 APK 생성/다운로드 또는 프로젝트 ZIP 내보내기 후 아래 경로에서 추출하세요.
+   - DevShield-Latest.apk
+   - .build-outputs/app-debug.apk
+   - app/build/outputs/apk/debug/app-debug.apk
+   (세 파일 모두 동일한 SHA-256 최신 빌드입니다.)
+
+설치 후 확인 방법
+- 우측 상단 ⋮ 메뉴 -> [앱 정보 · 기능 점검]에서 libtor.so, 기기 ABI, Gemini 키 슬롯 상태, 탑재 기능을 바로 확인하세요.
+- 우측 상단 ⋮ 메뉴 -> [Gemini API 키 설정 (최대 7개)]에 키를 직접 입력하고 모델을 고른 뒤 연결 테스트를 누르세요.

@@ -1,0 +1,6 @@
+{
+  "name": "DevShield",
+  "description": "Ad-blocking Android browser with Chrome PC-style F12 DevTools (Elements, Console, Network, Application, AdBlock) and Samsung Internet-inspired auto light/dark UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

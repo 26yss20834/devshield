@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">DevShield</string>
+    <string name="cd_back">뒤로</string>
+    <string name="cd_forward">앞으로</string>
+    <string name="cd_home">홈</string>
+    <string name="cd_reload">새로고침</string>
+    <string name="cd_stop">중지</string>
+    <string name="cd_devtools">F12 개발자 도구</string>
+    <string name="cd_tabs">탭 목록</string>
+    <string name="cd_menu">빠른 메뉴</string>
+    <string name="cd_shield">광고 차단 보호</string>
+    <string name="cd_tor">Tor 네트워크</string>
+    <string name="cd_quiz_mode">AI 퀴즈 모드</string>
+    <string name="cd_bookmark">북마크</string>
+    <string name="cd_clear_url">주소 지우기</string>
+    <string name="cd_inspect_element">페이지 요소 선택</string>
+    <string name="cd_device_toggle">모바일/데스크톱 모드 전환</string>
+    <string name="cd_dock_options">도킹 위치 옵션</string>
+    <string name="cd_close_devtools">개발자 도구 닫기</string>
+    <string name="cd_clear_logs">지우기</string>
+    <string name="cd_run_js">JS 실행</string>
+    <string name="cd_record_network">네트워크 기록 토글</string>
+    <string name="cd_add_rule">규칙 추가</string>
+    <string name="cd_delete">삭제</string>
+    <string name="cd_copy">복사</string>
+    <string name="cd_new_tab">새 탭</string>
+    <string name="cd_secret_tab">비밀 탭</string>
+    <string name="cd_start_hero">DevShield 개발자 브라우저 배경</string>
+    <string name="url_bar_hint">URL 입력 또는 검색</string>
+    <string name="console_prompt_hint">JavaScript 입력 후 실행 (예: document.title)</string>
+    <string name="filter_placeholder">필터</string>
+    <string name="mode_balanced">균형</string>
+    <string name="mode_strict">엄격</string>
+    <string name="mode_max">최대</string>
+</resources>
